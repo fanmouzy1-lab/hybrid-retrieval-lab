@@ -1,0 +1,3 @@
+﻿method,query_count,avg_build_seconds,avg_query_seconds,recall_at_1,recall_at_5,recall_at_10,mrr_at_10,ndcg_at_10
+ours_bm25,100,13.681337,0.024341,0.21,0.27,0.31,0.2389,0.2557
+pyserini_bm25,100,8.81935,0.003372,0.21,0.27,0.31,0.2391,0.2559

@@ -1,0 +1,4 @@
+﻿method,query_count,top_k,avg_build_seconds,avg_query_seconds,recall_at_1,recall_at_5,recall_at_10,mrr_at_10,ndcg_at_10
+bm25,100,10,13.681337,0.02321,0.21,0.27,0.31,0.2389,0.2557
+hnsw,100,10,12.268727,0.000737,0.44,0.55,0.58,0.4871,0.5097
+hybrid,100,10,25.83739,0.023902,0.44,0.57,0.6,0.4906,0.517

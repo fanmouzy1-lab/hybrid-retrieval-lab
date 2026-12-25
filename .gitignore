@@ -1,0 +1,30 @@
+# Local Python environment and generated artifacts
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+build/
+dist/
+
+# Data, experiment runs, and native binaries are generated locally
+/data/
+/experiments/
+/bin/
+*.npy
+*.parquet
+*.pkl
+
+# Developer and editor settings
+.idea/
+.vscode/
+.env
+.env.*
+desktop.ini
+Thumbs.db
+.DS_Store
+
+# Other local GitHub project workspaces
+/.local-projects/

@@ -1,0 +1,6 @@
+﻿metric,value
+top1_doc_exact_match_rate,0.97
+top5_doc_exact_match_rate,0.58
+top10_doc_exact_match_rate,0.21
+avg_top10_doc_overlap,9.61
+same_relevant_rank_rate,0.99

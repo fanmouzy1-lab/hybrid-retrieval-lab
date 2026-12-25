@@ -1,0 +1,27 @@
+name: Retrieval smoke test
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  smoke:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install project and HNSW backend
+        run: python -m pip install -e '.[vector]'
+      - name: Run offline retrieval example
+        run: python examples/quickstart.py
+      - name: Build C++ baselines
+        run: python scripts/build_cpp.py
+      - name: Query with both native methods
+        run: |
+          python scripts/run_retrieval.py --method brute_force --query-id 1 --top-k 3 --vector-store-dir data/example/vector_store --output-dir data/example/retrieval_runs
+          python scripts/run_retrieval.py --method single_layer_ann --query-id 1 --top-k 3 --vector-store-dir data/example/vector_store --output-dir data/example/retrieval_runs

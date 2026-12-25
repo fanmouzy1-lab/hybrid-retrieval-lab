@@ -1,0 +1,4 @@
+﻿method,query_count,avg_build_seconds,avg_query_seconds,recall_at_1,recall_at_5,recall_at_10,ef_construction
+hnsw,20,6.373086,0.00064,0.6,0.7,0.75,100
+hnsw,20,13.544389,0.00077,0.6,0.7,0.75,200
+hnsw,20,26.941992,0.000932,0.6,0.7,0.75,400

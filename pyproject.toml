@@ -1,0 +1,35 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "hybrid-retrieval-lab"
+version = "0.1.0"
+description = "Hybrid retrieval for Chinese knowledge bases with BM25, HNSW, and reproducible benchmarks"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "fanmouzy1-lab" }]
+dependencies = ["numpy>=1.24,<3"]
+keywords = ["retrieval", "bm25", "hnsw", "hybrid-search", "rag", "benchmark"]
+
+[project.optional-dependencies]
+vector = ["hnswlib==0.8.0"]
+benchmark = [
+    "hnswlib==0.8.0",
+    "huggingface-hub>=0.20",
+    "pyarrow>=14",
+    "sentence-transformers>=3,<6",
+]
+validation = ["pyserini==1.6.0"]
+rag = [
+    "hnswlib==0.8.0",
+    "huggingface-hub>=0.20",
+    "sentence-transformers>=3,<6",
+    "torch>=2.1",
+    "transformers>=4.37,<6",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]

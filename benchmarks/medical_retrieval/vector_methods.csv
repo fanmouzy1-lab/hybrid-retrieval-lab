@@ -1,0 +1,4 @@
+﻿method,query_count,avg_build_seconds,avg_query_seconds,recall_at_1,recall_at_5,recall_at_10
+brute_force,20,0.0,0.039225,0.6,0.7,0.75
+hnsw,20,14.224366,0.001042,0.6,0.7,0.75
+single_layer_ann,20,30.138277,0.0004,0.1,0.2,0.2
